@@ -1,0 +1,139 @@
+/* GENERAL RESET & BASE */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    scroll-behavior: smooth;
+}
+
+
+/* BODY */
+body {
+    background-image: url(playstation-blue-5120x2880-24671.jpg);
+    background-repeat: no-repeat;
+    background-size: cover;
+    min-height: 100vh;
+    color: #e6e6e6;
+    backdrop-filter: blur(3px);
+}
+
+/* LINKS */
+a {
+    color: hsl(295, 36%, 46%);   /* softer cyber cyan */
+    text-decoration: none;
+    display: inline-block;
+    transition: transform 0.2s;
+    cursor: pointer;
+}
+
+a:hover {
+    color: #7df9ff;
+    text-decoration: underline;
+    
+}
+
+/* CONTAINER */
+.container {
+    padding: 40px;
+    width: 90%;
+    max-width: 1000px;
+    margin: 40px auto;
+    border-radius: 20px;
+    min-height: 720px;
+
+    
+      
+      
+
+}
+
+/* HEADER */
+header {  
+    padding: 20px 0;
+    border-bottom: 2px solid hsl(295, 36%, 46%);
+    text-align: center;
+
+}
+
+header h1 {
+    font-size: 2.2em;
+    color: hsl(292, 17%, 67%);
+    letter-spacing: 1px;
+}
+
+/* NAVIGATION */
+nav {
+    margin-top: 10px;
+    display: inline-block;  /* so transform works better */
+    transition: transform 0.2s;
+    position: relative;     /* required for movement */
+}
+
+nav a {
+    margin: 0 15px;
+    font-weight: bold;
+    font-size: 16px;
+
+  
+}
+
+/* SECTIONS */
+section {
+    margin: 20px;
+}
+
+/* TEXT */
+p {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 15px;
+}
+
+/* HEADINGS */
+h2 {
+    color: #7aa2ff;   /* muted tech purple */
+    margin-bottom: 15px;
+}
+
+/* LISTS */
+ul {
+    margin-left: 20px;
+}
+
+li {
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 15px 0;
+    border-top: 2px solid hsl(300, 35%, 49%);
+    color: #cfd8ff;
+    font-size: 16px;
+    
+}
+
+/* BUTTONS */
+button {
+    background-color: #3ddcda;
+    border: none;
+    padding: 10px 20px;
+    color: #0b0f1a;
+    font-weight: bold;
+    cursor: pointer;
+    border-radius: 6px;
+    transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+button:hover {
+    background-color: #2bbcbc;   /* ✅ BUG FIXED HERE */
+    transform: translateY(-2px);
+}
+.hover-word {
+    display: inline-block;
+    transition: transform 0.2s;
+    cursor: pointer;
+  }
+  
